@@ -3,5 +3,5 @@
 * [[Protocol]]
 * [[API]]
 * [[Extensibility]]
-* [[Compression]]
+* [[Caching]]
 * [[Comparison with Hessian]]
