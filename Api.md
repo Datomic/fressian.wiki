@@ -6,7 +6,7 @@ The primary interface to Fressian is the [Reader](http://datomic.github.com/fres
 
 ### Extensibility
 
-Fressian can be extended to custom types by implementing [ReadHandler](http://datomic.github.com/fressian/javadoc/org/fressian/handlers/ReadHandler.html) and [WriteHandler](http://datomic.github.com/fressian/javadoc/org/fressian/handlers/WriterHandler.html). WriteHandlers are made available to the Writer via an [ILookup](http://datomic.github.com/fressian/javadoc/org/fressian/handlers/ILookup.html) implementation that takes the class of the object being written, and returns a map from the tag string to the WriterHandler.  ReadHandlers are made available to the Reader via an Ilookup implementation that takes the object being read, and returns a ReadHandler for that object. 
+Fressian can be extended to custom types by implementing [ReadHandler](http://datomic.github.com/fressian/javadoc/org/fressian/handlers/ReadHandler.html) and [WriteHandler](http://datomic.github.com/fressian/javadoc/org/fressian/handlers/WriteHandler.html). WriteHandlers are made available to the Writer via an [ILookup](http://datomic.github.com/fressian/javadoc/org/fressian/handlers/ILookup.html) implementation that takes the class of the object being written, and returns a map from the tag string to the WriterHandler.  ReadHandlers are made available to the Reader via an Ilookup implementation that takes the object being read, and returns a ReadHandler for that object. 
 
 ### Handling Unknown Tags
 
