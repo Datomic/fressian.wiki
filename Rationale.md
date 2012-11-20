@@ -19,7 +19,7 @@ Because fressian is self-describing, there is no separate schema language. Reade
 
 ## Extensible
 
-Writers can register new, named types, which are built recursively atop existing types. There are no object or reference types, only data values. Readers can register handlers that are driven by the type name to produce whatever data type they want locally. Readers can *always* read types in a generic way, even if they do not provide a handler.
+Writers can [register](Extensibility) new, named types, which are built recursively atop existing types. There are no object or reference types, only data values. Readers can register handlers that are driven by the type name to produce whatever data type they want locally. Readers can *always* read types in a generic way, even if they do not provide a handler.
 
 ## Batteries Included
 
@@ -38,5 +38,5 @@ Fressian is binary, and can efficiently represent both textual and binary data.
 
 ## Efficient
 
-Fressian is designed for efficient serialization and deserialization, and for compact size representation, but *without* compromising on any of the goals listed above.
+Fressian is designed for efficient serialization and deserialization, and for compact size representation, but *without* compromising on any of the goals listed above. Of particular interest is Fressian's support for [domain-specific compression](Caching).
 
