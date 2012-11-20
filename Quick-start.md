@@ -7,7 +7,7 @@ w.writeObject(bunchOfData());
 ByteArrayInputStream bais = new ByteArrayInputStream(baos.toByteArray());
 Reader r = new FressianReader(bais);
 Object result = r.readObject());
-``` 
+```
 
 Fressian has a rich set of built-in data types, so the `bunchOfData` can contain a wide variety of things. 
 
