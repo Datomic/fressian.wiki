@@ -10,7 +10,7 @@ w.writeObject(data, true);
 System.out.println("\tSerialized size of two bunches: " + baos.size());
 ```
 
-In the example above, the second write of `data` will only add one byte to the array, regardless of the size of data. [Full example](https://github.com/Datomic/fressian/blob/master/examples/org/fressian/Examples.java)
+In the example above, the second write of `data` will only add one byte to the array, regardless of the size of data. You can see the full example [here](https://github.com/Datomic/fressian/blob/master/examples/org/fressian/Examples.java)
 
 ### Tags are automatically cached
 
