@@ -4,4 +4,4 @@
 * [[API]]
 * [[Extensibility]]
 * [[Compression]]
-* [[Hessian]]
+* [[Comparison with Hessian]]
