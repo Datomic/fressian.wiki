@@ -7,7 +7,7 @@ Fressian is designed to be:
 * binary
 * efficient
 
-Each of these is elaborated below
+Each of these is elaborated below.
 
 ## Self-describing
 
