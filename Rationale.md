@@ -11,7 +11,7 @@ Each of these is elaborated below
 
 ## Self-describing
 
-Fressian is a byte-code driven format. The byte codes describe the primitive types, and provide a tagging mechanism so that extension types. 
+Fressian is a byte-code driven format. The byte codes describe the primitive types, and provide a tagging mechanism so that extensions can describe themselves.
 
 ## Schema-free
 
