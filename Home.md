@@ -11,8 +11,9 @@ Fressian is an extensible binary data notation. It is inspired by, and shares ma
 
 ### Implementer docs
 
-* [[Bytescodes]]
+* [[Bytecodes]]
 * [[Packed Representations]]
+* [[Chunked Representations]]
 
 ### Etc.
 
