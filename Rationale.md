@@ -1,4 +1,4 @@
-Fressian is designed to be:
+Fressian is designed to communicate **values** in a way that is:
 
 * self-describing
 * schema-free 
@@ -11,11 +11,11 @@ Each of these is elaborated below.
 
 ## Self-describing
 
-Fressian is a byte-code driven format. The byte codes describe the primitive types, and provide a tagging mechanism so that extensions can describe themselves.
+Fressian is a byte-code driven format. The byte codes describe the primitive types, and provide a tagging mechanism so that extensions can describe themselves in terms of primitives and other extensions.
 
 ## Schema-free
 
-Because fressian is self-describing, there is no separate schema language. Readers and writers never use, or need, out-of-band communication in order to understand each other.
+Because fressian is self-describing, there is no separate schema language, in or out of band. Readers do not need any additional information in order to be able to read any message. There is no in-band schema overhead for small messages.
 
 ## Extensible
 
