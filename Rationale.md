@@ -1,23 +1,42 @@
-Fressian is an extensible binary data notation. Fressian is used by
-Datomic and other applications as a data transfer format. This spec
-describes Fressian in isolation from those and other specific use
-cases, to help facilitate implementation of readers and writers in
-other languages, and for other uses.
+Fressian is designed to be:
 
-Fressian supports a rich set of built-in elements, and the definition
-of extension elements in terms of the others. Users of data formats
-without such facilities must rely on either convention or context to
-convey elements not included in the base set. This greatly complicates
-application logic, betraying the apparent simplicity of the
-format. Fressian is simple, yet powerful enough to meet the demands of
-applications without convention or complex context-sensitive logic.
+* self-describing
+* schema-free 
+* extensible
+* batteries-included
+* binary
+* efficient
 
-Fressian is a counterpart to
-[edn](https://github.com/edn-format/edn), and shares many of the same
-design objects. The key additional objective that separates Fressian
-from edn is efficiency. To that end Fressian:
+Each of these is elaborated below
 
-* is a binary format
-* directly supports platform primitive types
-* directly supports platform arrays
-* enables inline caching
+## Self-describing
+
+Fressian is a byte-code driven format. The byte codes describe the primitive types, and provide a tagging mechanism so that extension types. 
+
+## Schema-free
+
+Because fressian is self-describing, there is no separate schema language. Readers and writers never use, or need, out-of-band communication in order to understand each other.
+
+## Extensible
+
+Writers can register new, named types, which are built recursively atop existing types. There are no object or reference types, only data values. Readers can register handlers that are driven by the type name to produce whatever data type they want locally. Readers can *always* read types in a generic way, even if they do not provide a handler.
+
+## Batteries Included
+
+Fressian includes a rich set of built-in types. In addition to the usual primitive types and collections, there are also
+
+* sets
+* two symbolic name types
+* UUIDs
+* instants in time
+* platform primitive arrays
+* URIs
+
+## Binary
+
+Fressian is binary, and can efficiently represent both textual and binary data.
+
+## Efficient
+
+Fressian is designed for efficient serialization and deserialization, and for compact size representation, but *without* compromising on any of the goals listed above.
+
