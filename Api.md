@@ -1,4 +1,4 @@
-The Fressian API is a logical API, and should be implementable in most modern languages. For ease of exposition, this documentation here uses the concrete reference implementation language (Java).
+The Fressian API is a logical API, and should be implementable in most modern languages. For ease of exposition, this documentation uses the concrete reference implementation language (Java).
 
 ### Reading and Writing
 
@@ -14,4 +14,4 @@ If a Fressian reader encounters a tag it does not recognize (i.e. no ReadHandler
 
 ### Caching Objects
 
-There are two way to request than an object be cached. You can call the [writeAs](http://datomic.github.com/fressian/javadoc/org/fressian/Writer.html#writeAs) method with `cache` set to `true` to explicitly cache an object. Or, you can wrap an object in an instance of [Cached](http://datomic.github.com/fressian/javadoc/org/fressian/Cached.html), which will cause the wrapped object to be cached.  The Cached wrapper is intended for the case where an object is nested inside some other object or collection, to request caching even when the writer for the container did not request it.
+There are two ways to request that an object be cached. You can call the [writeAs](http://datomic.github.com/fressian/javadoc/org/fressian/Writer.html#writeAs) method with `cache` set to `true` to explicitly cache an object. Or, you can wrap an object in an instance of [Cached](http://datomic.github.com/fressian/javadoc/org/fressian/Cached.html), which will cause the wrapped object to be cached.  The Cached wrapper is intended for the case where an object is nested inside some other object or collection, to request caching even when the writer for the container did not request it.
