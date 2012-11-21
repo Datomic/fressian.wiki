@@ -1,4 +1,4 @@
-Fressian can cache values that it encounters, associating those values with a short (often single byte!) bytecode sequence. Subsequent writes of the same value will write the short bytecode sequence instead. Caching if off by default, but can be activated by passing true to `writeObject`:
+Fressian can cache values that it encounters, associating those values with a short (often single byte!) bytecode sequence. Subsequent writes of the same value will write the short bytecode sequence instead. Caching is off by default, but can be activated by passing true to `writeObject`:
 
 ```java
 ByteArrayOutputStream baos = new ByteArrayOutputStream();
@@ -10,7 +10,7 @@ w.writeObject(data, true);
 System.out.println("\tSerialized size of two bunches: " + baos.size());
 ```
 
-In the example above, the second write of `data` will only add one byte to the array, regardless of the size of data. You can see the full example [here](https://github.com/Datomic/fressian/blob/master/examples/org/fressian/Examples.java)
+In the example above, the second write of `data` will only add one byte to the array, regardless of the size of data. You can see the full example [here](https://github.com/Datomic/fressian/blob/master/examples/org/fressian/Examples.java).
 
 ### Tags are automatically cached
 
