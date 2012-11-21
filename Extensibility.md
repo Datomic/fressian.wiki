@@ -1,4 +1,4 @@
-Fressian writers can define new struct types on the fly. A Struct definition consists of the `STRUCT_TYPE` byte code, followed be the struct tag (a string uniquely naming the struct), followed by the number of fields in the struct (an integer), followed by the fields
+Fressian writers can define new struct types on the fly. A Struct definition consists of the `STRUCT_TYPE` byte code, followed by the struct tag (a string uniquely naming the struct), followed by the number of fields in the struct (an integer), followed by the fields.
 
 When it sees a struct for the first time, the serialization library assigns it a byte code representation. The first sixteen structs encountered get single byte codes starting at `STRUCT_CACHE_PACKED_START`. Subsequent structs are encoded as the bytecode `STRUCT`, plus the ordinal number of the struct's first appearance.
 
