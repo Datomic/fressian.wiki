@@ -1,4 +1,4 @@
-If you are using it from Clojure, you are likely to want a few niceties:
+If you are using Fressian from Clojure, you are likely to want a few niceties:
 
 * Canonical wire representations for Clojure types.
 * Installed handlers for those canonical representations
