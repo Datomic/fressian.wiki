@@ -8,6 +8,7 @@ Fressian is an extensible binary data notation. It is inspired by, and shares ma
 * [[API]]
 * [[Extensibility]]
 * [[Caching]]
+* [[Using from Clojure]]
 
 ### Implementer docs
 
