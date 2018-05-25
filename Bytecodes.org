@@ -31,7 +31,7 @@ Bytecodes used by Fressian
 |  STRING_PACKED_LENGTH |      da - e2 |                                                        Packed string |
 |          STRING_CHUNK |           e2 |                                                    Chunk of a string |
 |                STRING |           e3 |                                                      Unpacked string |
-|    LIST_PACKED_LENGTH |      e4 - ec |                                                        Packed string |
+|    LIST_PACKED_LENGTH |      e4 - ec |                                                          Packed list |
 |                  LIST |           ec |                                                        Unpacked list |
 |     BEGIN_CLOSED_LIST |           ed |         Variable length list, expect termination with END_COLLECTION |
 |       BEGIN_OPEN_LIST |           ee | Variable length list, terminate with END_COLLECTION or end of stream |
