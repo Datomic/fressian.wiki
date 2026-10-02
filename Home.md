@@ -1,4 +1,4 @@
-Fressian is an extensible binary data notation. It is inspired by, and shares many design objectives with
+  Fressian is an extensible binary data notation. It is inspired by, and shares many design objectives with
 [Hessian](http://hessian.caucho.com/) and [edn](https://github.com/edn-format/edn).
 
 ### User docs 
